@@ -1,0 +1,6 @@
+#FileLock
+#Wed Dec 17 22:13:51 IST 2025
+hostName=192.168.1.39
+id=19b2d3254d169cb6fe1e05cd71dba7fad1b0fa048e0
+method=file
+server=192.168.1.39\:49719
